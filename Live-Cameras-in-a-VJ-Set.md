@@ -47,4 +47,4 @@ Run the sequence for the expected set duration with the final effects and output
 
 ## Continue learning
 
-[Wiki home](https://github.com/VJsMag/website/wiki) · [Sharing Video with Spout Syphon and NDI](https://github.com/VJsMag/website/wiki/Sharing-Video-with-Spout-Syphon-and-NDI) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider)
+[Wiki home](https://github.com/VJsMag/website/wiki) · [Sharing Video with Spout Syphon and NDI](https://github.com/VJsMag/website/wiki/Sharing-Video-with-Spout-Syphon-and-NDI) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider) · [Measuring Latency in a VJ System](https://github.com/VJsMag/website/wiki/Measuring-Latency-in-a-VJ-System)
