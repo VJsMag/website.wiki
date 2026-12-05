@@ -28,4 +28,4 @@ Run the same section three times. On the first pass, make every cue. On the seco
 
 Before performing, check the opening and closing pictures on the audience output. Agree with the performer or stage manager on the signal for the start, the ending image, and who takes over the screen afterward. Keep that ending image within reach if the track finishes early.
 
-**Related guides** · [Building a VJ Loop Library](https://github.com/VJsMag/website/wiki/Building-a-VJ-Loop-Library)
+**Related guides** · [Building a VJ Loop Library](https://github.com/VJsMag/website/wiki/Building-a-VJ-Loop-Library) · [Wiki home](https://github.com/VJsMag/website/wiki) · [MIDI and OSC Performance Controls](https://github.com/VJsMag/website/wiki/MIDI-and-OSC-Performance-Controls) · [Tempo Sync and Timecode](https://github.com/VJsMag/website/wiki/Tempo-Sync-and-Timecode)
