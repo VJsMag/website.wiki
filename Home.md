@@ -23,6 +23,19 @@ A VJ chooses, layers and changes images in front of an audience. A shot can carr
 | I need to coordinate the performance with a venue crew. | [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider) — Adapt the equipment handoff, cue sheet and show-file checklist. |
 | I need to know whether this setup can run the show. | [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) — Measure the busiest cue, investigate slowdowns and rehearse a fallback. |
 
+### Image design, projection and documentation
+
+| What are you working on? | Read the guide |
+| --- | --- |
+| I need to choose a projector position and lens. | [Projector Placement and Lens Planning](https://github.com/VJsMag/website/wiki/Projector-Placement-and-Lens-Planning) — Calculate image size and distance, then check shift, focus and venue geometry. |
+| I want several projectors to form one continuous image. | [Blending Multiple Projectors](https://github.com/VJsMag/website/wiki/Blending-Multiple-Projectors) — Work through overlap, alignment, brightness matching, black levels and motion tests. |
+| My overlays have halos or blend unpredictably. | [Compositing with Alpha Masks and Blend Modes](https://github.com/VJsMag/website/wiki/Compositing-with-Alpha-Masks-and-Blend-Modes) — Inspect alpha conventions, masks, keys and compositing with controlled examples. |
+| My colors and contrast change between screens. | [Color and Contrast for Live Visuals](https://github.com/VJsMag/website/wiki/Color-and-Contrast-for-Live-Visuals) — Check SDR assumptions, RGB range, grayscale patterns, gradients and palette choices. |
+| I want to capture or stream the finished performance. | [Recording and Streaming a VJ Performance](https://github.com/VJsMag/website/wiki/Recording-and-Streaming-a-VJ-Performance) — Set up OBS, choose recording formats, route audio and verify the completed file. |
+| I need to restore this show months later. | [Preparing a VJ Show Archive](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Show-Archive) — Collect dependencies, document the performed state, verify copies and rehearse a restoration. |
+| I want visitors to influence the visuals. | [Designing Interactive Visual Installations](https://github.com/VJsMag/website/wiki/Designing-Interactive-Visual-Installations) — Design observable responses, calibrate measurements and test a stable presence state. |
+| I want to create a visual with shader code. | [Writing a First GLSL Visual](https://github.com/VJsMag/website/wiki/Writing-a-First-GLSL-Visual) — Build a controllable orbiting ring, inspect coordinates and test parameter limits. |
+
 ### A first rehearsal with one screen
 
 Choose a track you know well. Mark the moment when a sound disappears and the moment it comes back. Pick one image you can hold across the silence and one visible movement for the return. Run the passage twice. On the second pass, look at the audience screen while you trigger the movement. If it feels late, look for the first frame where the subject actually moves. That frame is your visual cue.
