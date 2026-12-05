@@ -63,4 +63,4 @@ If there is only a fresh rectangle, inspect Reset, Target TOP and whether `level
 
 ## Continue learning
 
-[Wiki home](https://github.com/VJsMag/website/wiki) · [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) · [MIDI and OSC Performance Controls](https://github.com/VJsMag/website/wiki/MIDI-and-OSC-Performance-Controls)
+[Wiki home](https://github.com/VJsMag/website/wiki) · [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) · [MIDI and OSC Performance Controls](https://github.com/VJsMag/website/wiki/MIDI-and-OSC-Performance-Controls) · [Writing a First GLSL Visual](https://github.com/VJsMag/website/wiki/Writing-a-First-GLSL-Visual) · [Designing Interactive Visual Installations](https://github.com/VJsMag/website/wiki/Designing-Interactive-Visual-Installations)
