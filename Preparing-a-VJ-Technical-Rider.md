@@ -56,4 +56,4 @@ At the venue, repeat the starting cue, camera cue, fallback and ending cue over 
 
 ## Continue learning
 
-[Wiki home](https://github.com/VJsMag/website/wiki) · [Designing for LED Walls](https://github.com/VJsMag/website/wiki/Designing-for-LED-Walls) · [Tempo Sync and Timecode](https://github.com/VJsMag/website/wiki/Tempo-Sync-and-Timecode)
+[Wiki home](https://github.com/VJsMag/website/wiki) · [Designing for LED Walls](https://github.com/VJsMag/website/wiki/Designing-for-LED-Walls) · [Tempo Sync and Timecode](https://github.com/VJsMag/website/wiki/Tempo-Sync-and-Timecode) · [Preparing a VJ Show Archive](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Show-Archive) · [Projector Placement and Lens Planning](https://github.com/VJsMag/website/wiki/Projector-Placement-and-Lens-Planning)
