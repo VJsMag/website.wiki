@@ -52,4 +52,4 @@ Build a two-minute cue using one external generator. Start with a local clip, br
 
 ## Continue learning
 
-[Wiki home](https://github.com/VJsMag/website/wiki) · [Live Cameras in a VJ Set](https://github.com/VJsMag/website/wiki/Live-Cameras-in-a-VJ-Set) · [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance)
+[Wiki home](https://github.com/VJsMag/website/wiki) · [Live Cameras in a VJ Set](https://github.com/VJsMag/website/wiki/Live-Cameras-in-a-VJ-Set) · [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) · [Managing a VJ Show Network](https://github.com/VJsMag/website/wiki/Managing-a-VJ-Show-Network)
