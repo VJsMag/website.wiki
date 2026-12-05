@@ -10,6 +10,19 @@ A VJ chooses, layers and changes images in front of an audience. A shot can carr
 | My laptop has a picture, but the venue screen is dark or cropped. | [Live Video Output and Black-Screen Troubleshooting](https://github.com/VJsMag/website/wiki/Live-Video-Output-and-Black%E2%80%90Screen-Troubleshooting) — Follow a test image from the final mix through the house switcher to the screen. |
 | I want one animation to cross two physical surfaces. | [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal) — Align a labeled card, then send a moving dot across the gap. |
 
+### Develop your live setup
+
+| What are you working on? | Read the guide |
+| --- | --- |
+| I want to perform with a controller or tablet. | [MIDI and OSC Performance Controls](https://github.com/VJsMag/website/wiki/MIDI-and-OSC-Performance-Controls) — Map faders, pads and OSC messages, then rehearse reconnecting them. |
+| My visuals need to follow music or a prepared timeline. | [Tempo Sync and Timecode](https://github.com/VJsMag/website/wiki/Tempo-Sync-and-Timecode) — Test tempo, phase, Link, timecode and arrival at the audience. |
+| I want to connect creative applications or computers. | [Sharing Video with Spout Syphon and NDI](https://github.com/VJsMag/website/wiki/Sharing-Video-with-Spout-Syphon-and-NDI) — Build a named video route and test bandwidth, transparency and recovery. |
+| I want to mix a live camera with prepared visuals. | [Live Cameras in a VJ Set](https://github.com/VJsMag/website/wiki/Live-Cameras-in-a-VJ-Set) — Check capture formats, camera settings, delay and the audio route. |
+| The stage has several LED surfaces with a pixel map. | [Designing for LED Walls](https://github.com/VJsMag/website/wiki/Designing-for-LED-Walls) — Work through a three-screen map and test titles from the audience. |
+| I want to make trails, spirals and evolving imagery. | [Generative Visuals and Feedback](https://github.com/VJsMag/website/wiki/Generative-Visuals-and-Feedback) — Build a TouchDesigner feedback network with controlled decay and reset. |
+| I need to coordinate the performance with a venue crew. | [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider) — Adapt the equipment handoff, cue sheet and show-file checklist. |
+| I need to know whether this setup can run the show. | [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) — Measure the busiest cue, investigate slowdowns and rehearse a fallback. |
+
 ### A first rehearsal with one screen
 
 Choose a track you know well. Mark the moment when a sound disappears and the moment it comes back. Pick one image you can hold across the silence and one visible movement for the return. Run the passage twice. On the second pass, look at the audience screen while you trigger the movement. If it feels late, look for the first frame where the subject actually moves. That frame is your visual cue.
