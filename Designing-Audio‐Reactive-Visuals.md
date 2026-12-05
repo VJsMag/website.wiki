@@ -37,4 +37,4 @@ Play five seconds of each test through the same input, at the level you expect d
 
 A sustained bass line can hold the image open even when the drummer stops. This patch measures low-frequency energy. For a move that must land exactly on a particular kick, ask for an isolated kick feed or make that entrance a manual cue.
 
-**Related guides** · [Performing Your First VJ Set](https://github.com/VJsMag/website/wiki/Performing-Your-First-VJ-Set)
+**Related guides** · [Performing Your First VJ Set](https://github.com/VJsMag/website/wiki/Performing-Your-First-VJ-Set) · [Wiki home](https://github.com/VJsMag/website/wiki) · [Generative Visuals and Feedback](https://github.com/VJsMag/website/wiki/Generative-Visuals-and-Feedback) · [MIDI and OSC Performance Controls](https://github.com/VJsMag/website/wiki/MIDI-and-OSC-Performance-Controls)
