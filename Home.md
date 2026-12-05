@@ -36,6 +36,19 @@ A VJ chooses, layers and changes images in front of an audience. A shot can carr
 | I want visitors to influence the visuals. | [Designing Interactive Visual Installations](https://github.com/VJsMag/website/wiki/Designing-Interactive-Visual-Installations) — Design observable responses, calibrate measurements and test a stable presence state. |
 | I want to create a visual with shader code. | [Writing a First GLSL Visual](https://github.com/VJsMag/website/wiki/Writing-a-First-GLSL-Visual) — Build a controllable orbiting ring, inspect coordinates and test parameter limits. |
 
+### Creating content and rehearsing the show
+
+| What are you working on? | Read the guide |
+| --- | --- |
+| I want to create motion that repeats without a visible seam. | [Making Seamless Animation Loops](https://github.com/VJsMag/website/wiki/Making-Seamless-Animation-Loops) — Build periodic motion, handle the final frame and inspect the loop boundary. |
+| I want to make original 3D material for my set. | [Building a First 3D VJ Scene](https://github.com/VJsMag/website/wiki/Building-a-First-3D-VJ-Scene) — Arrange a small Blender scene, control its camera and lighting, and prepare a test render. |
+| My titles need to remain readable during the performance. | [Designing Typography for Live Visuals](https://github.com/VJsMag/website/wiki/Designing-Typography-for-Live-Visuals) — Design text hierarchy and motion, test characters and check the audience view. |
+| I need a visual direction that fits a musician's performance. | [Planning Visuals with a Musician](https://github.com/VJsMag/website/wiki/Planning-Visuals-with-a-Musician) — Build a shared brief, map musical sections and turn rehearsal feedback into clear changes. |
+| I want a repeatable show that can recover from missed cues. | [Building Cue Lists for Live Shows](https://github.com/VJsMag/website/wiki/Building-Cue-Lists-for-Live-Shows) — Define cue states, test automation timing and rehearse interruptions. |
+| I want video to control the color of pixel fixtures. | [Pixel Mapping for Lighting Fixtures](https://github.com/VJsMag/website/wiki/Pixel-Mapping-for-Lighting-Fixtures) — Plan channel footprints, Art-Net addressing and control ownership with the lighting operator. |
+| Several computers and devices need to communicate reliably. | [Managing a VJ Show Network](https://github.com/VJsMag/website/wiki/Managing-a-VJ-Show-Network) — Document addresses, separate discovery from media transport and test network recovery. |
+| I need to find where the visible response becomes delayed. | [Measuring Latency in a VJ System](https://github.com/VJsMag/website/wiki/Measuring-Latency-in-a-VJ-System) — Measure the full video route, compare repeated observations and apply compensation. |
+
 ### A first rehearsal with one screen
 
 Choose a track you know well. Mark the moment when a sound disappears and the moment it comes back. Pick one image you can hold across the silence and one visible movement for the return. Run the passage twice. On the second pass, look at the audience screen while you trigger the movement. If it feels late, look for the first frame where the subject actually moves. That frame is your visual cue.
