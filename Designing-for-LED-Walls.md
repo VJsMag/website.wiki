@@ -49,4 +49,4 @@ Record each slice's input source. In Arena, routing a layer directly to a slice 
 
 ## Continue learning
 
-[Wiki home](https://github.com/VJsMag/website/wiki) · [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider)
+[Wiki home](https://github.com/VJsMag/website/wiki) · [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider) · [Designing Typography for Live Visuals](https://github.com/VJsMag/website/wiki/Designing-Typography-for-Live-Visuals) · [Pixel Mapping for Lighting Fixtures](https://github.com/VJsMag/website/wiki/Pixel-Mapping-for-Lighting-Fixtures)
