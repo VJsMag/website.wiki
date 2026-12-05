@@ -24,4 +24,4 @@ If the show is live, ask the house operator to take the agreed fallback before p
 
 For example, if the house technician says “I see the orbiting circle on input 3, but program still shows the sponsor slide,” leave the laptop settings alone. Confirm the cue to take input 3. If program changes and the projector still shows the slide, ask which switcher output feeds the projector. An independently routed output may carry a different source.
 
-**Related guides** · [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal)
+**Related guides** · [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal) · [Wiki home](https://github.com/VJsMag/website/wiki) · [Sharing Video with Spout Syphon and NDI](https://github.com/VJsMag/website/wiki/Sharing-Video-with-Spout-Syphon-and-NDI) · [Live Cameras in a VJ Set](https://github.com/VJsMag/website/wiki/Live-Cameras-in-a-VJ-Set)
