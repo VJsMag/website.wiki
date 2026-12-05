@@ -24,4 +24,4 @@ Use names you could call out to another operator, such as `fan-wide-base`, `fan-
 
 Copy the show folder to another drive or machine. Open that copy with the original media location unavailable. Trigger each of the three files, stack the overlay and accent over the base, and run the busiest passage at the intended output size and frame rate. This checks for missing media and playback problems that a single clip preview can hide. Label the version you actually rehearsed.
 
-**Related guides** · [Performing Your First VJ Set](https://github.com/VJsMag/website/wiki/Performing-Your-First-VJ-Set)
+**Related guides** · [Performing Your First VJ Set](https://github.com/VJsMag/website/wiki/Performing-Your-First-VJ-Set) · [Wiki home](https://github.com/VJsMag/website/wiki) · [Testing VJ Hardware Performance](https://github.com/VJsMag/website/wiki/Testing-VJ-Hardware-Performance) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider)
