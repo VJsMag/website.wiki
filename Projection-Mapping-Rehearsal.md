@@ -24,4 +24,4 @@ Make a 1200 × 600 image. Give each 600 × 600 half an inset border, a circle an
 
 Save the output preset and the composition, keep the test card with the show media, and photograph the projected card from a repeatable position. Reopen the show and switch between the still and moving dot once more. If the surfaces change at the next venue, the saved card gives you a way to check what needs adjusting before loading a performance clip. For a larger worked example, see [Resolume's input-map tutorial](https://resolume.com/support/en/input-maps).
 
-**Related guides** · [Live Video Output and Black-Screen Troubleshooting](https://github.com/VJsMag/website/wiki/Live-Video-Output-and-Black%E2%80%90Screen-Troubleshooting)
+**Related guides** · [Live Video Output and Black-Screen Troubleshooting](https://github.com/VJsMag/website/wiki/Live-Video-Output-and-Black%E2%80%90Screen-Troubleshooting) · [Wiki home](https://github.com/VJsMag/website/wiki) · [Designing for LED Walls](https://github.com/VJsMag/website/wiki/Designing-for-LED-Walls) · [Preparing a VJ Technical Rider](https://github.com/VJsMag/website/wiki/Preparing-a-VJ-Technical-Rider)
