@@ -6,8 +6,8 @@ A VJ chooses, layers and changes images in front of an audience. A shot can carr
 | --- | --- |
 | I have a track and want to perform visuals to it. | [Performing Your First VJ Set](https://github.com/VJsMag/website/wiki/Performing-Your-First-VJ-Set) — Build a three-cue score and rehearse what happens if you miss the entrance. |
 | My clips look good in the editor but jump or layer badly during playback. | [Building a VJ Loop Library](https://github.com/VJsMag/website/wiki/Building-a-VJ-Loop-Library) — Make a frame-accurate loop, test transparency and package the set for another machine. |
-| I want sound to move one part of my image. | [Designing Audio-Reactive Visuals](https://github.com/VJsMag/website/wiki/Designing-Audio-Reactive-Visuals) — Build a TouchDesigner patch and tune its response against a quiet section and a loud one. |
-| My laptop has a picture, but the venue screen is dark or cropped. | [Live Video Output and Black-Screen Troubleshooting](https://github.com/VJsMag/website/wiki/Live-Video-Output-and-Black-Screen-Troubleshooting) — Follow a test image from the final mix through the house switcher to the screen. |
+| I want sound to move one part of my image. | [Designing Audio-Reactive Visuals](https://github.com/VJsMag/website/wiki/Designing-Audio%E2%80%90Reactive-Visuals) — Build a TouchDesigner patch and tune its response against a quiet section and a loud one. |
+| My laptop has a picture, but the venue screen is dark or cropped. | [Live Video Output and Black-Screen Troubleshooting](https://github.com/VJsMag/website/wiki/Live-Video-Output-and-Black%E2%80%90Screen-Troubleshooting) — Follow a test image from the final mix through the house switcher to the screen. |
 | I want one animation to cross two physical surfaces. | [Projection Mapping Rehearsal](https://github.com/VJsMag/website/wiki/Projection-Mapping-Rehearsal) — Align a labeled card, then send a moving dot across the gap. |
 
 ### A first rehearsal with one screen
